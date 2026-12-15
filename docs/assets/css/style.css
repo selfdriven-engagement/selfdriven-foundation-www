@@ -523,8 +523,13 @@ button.button{border:0;cursor:pointer;font:inherit;font-weight:600}
 .form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:8px}
 .form-note{flex:1 1 220px;font-size:13px;line-height:1.5;color:rgba(255,255,255,.72);margin:0}
 .form-note a{color:#ffffff}
+.form-status{flex:1 1 100%;font-size:14px;line-height:1.5;margin:0;color:var(--muted)}
+.form-status a{text-decoration-color:var(--orange);text-decoration-thickness:2px}
+.form-panel .form-status{color:rgba(255,255,255,.72)}
+.form-panel .form-status a{color:#ffffff}
+.form-panel .button.light:hover{background:var(--orange);color:#ffffff}
 
-/* Short utility pages (404, thanks) */
+/* Short utility pages (404) */
 .notice{max-width:46em;padding:40px 0 20px}
 .notice p:not(.eyebrow){font-size:19px;color:var(--muted)}
 .notice p a{text-decoration-color:var(--orange);text-decoration-thickness:2px}

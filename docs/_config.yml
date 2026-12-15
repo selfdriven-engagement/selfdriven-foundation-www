@@ -7,13 +7,8 @@ repo: "selfdriven-foundation"
 # so the same build works at <org>.github.io/<repo>/ and, once CNAME is added, at the
 # custom domain. Every internal link goes through the relative_url filter.
 
-contact_email: "hello@selfdriven.foundation"
-
-# Form endpoints (Formspree, Basin, an API Gateway + Lambda — anything that accepts an HTML POST).
-# Left blank, both forms fall back to opening the visitor's mail app addressed to contact_email.
-forms:
-  contact_action: ""
-  subscribe_action: ""
+# Both forms (contact, newsletter) build an email to this address in the visitor's mail app.
+contact_email: "team@selfdriven.foundation"
 
 plugins:
   - jekyll-sitemap

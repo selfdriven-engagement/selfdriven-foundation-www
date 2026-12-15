@@ -16,35 +16,15 @@ description: "Have questions, ideas, or partnership opportunities? We’d love t
 				</ul>
 			</div>
 			<div class="form-panel">
-				{% if site.forms.contact_action and site.forms.contact_action != "" %}
-				<form id="contact-form" action="{{ site.forms.contact_action }}" method="post">
-					<input type="hidden" name="_subject" value="Contact form — selfdriven.foundation" />
-					<input type="hidden" name="_next" value="{{ '/thanks' | absolute_url }}" />
-				{% else %}
-				<form id="contact-form" action="mailto:{{ site.contact_email }}" method="post" enctype="text/plain" data-mailto="{{ site.contact_email }}">
-				{% endif %}
-					<div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" type="text" maxlength="256" placeholder="Enter your full name" autocomplete="name" required /></div>
-					<div class="field"><label for="email">Email address</label><input class="input" id="email" name="email" type="email" maxlength="256" placeholder="Enter your email address" autocomplete="email" required /></div>
-					<div class="field"><label for="message">Message</label><textarea class="input" id="message" name="message" maxlength="5000" placeholder="Type your message here" required></textarea></div>
+				<form id="contact-form" action="mailto:{{ site.contact_email }}?subject=Website%20enquiry" method="post" enctype="text/plain" data-mailto="{{ site.contact_email }}" data-subject="Website enquiry">
+					<div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" data-label="Name" type="text" maxlength="256" placeholder="Enter your full name" autocomplete="name" required /></div>
+					<div class="field"><label for="email">Email address</label><input class="input" id="email" name="email" data-label="Email" type="email" maxlength="256" placeholder="Enter your email address" autocomplete="email" required /></div>
+					<div class="field"><label for="message">Message</label><textarea class="input" id="message" name="message" maxlength="1200" placeholder="Type your message here" required></textarea></div>
 					<div class="form-foot">
 						<button class="button light" type="submit">Get in Touch <span>{% include arrow.html %}</span></button>
 						<p class="form-note">By submitting the form, you agree with our <a href="/legal/privacy-policy">Privacy</a> and <a href="/legal/terms-of-service">Terms</a>.</p>
 					</div>
+					<p class="form-status" role="status" hidden>Your email app should now be open with your message ready to go — press send to finish. Nothing opened? Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
 				</form>
 			</div>
 		</section>
-{% unless site.forms.contact_action and site.forms.contact_action != "" %}
-<script>
-	/* No form endpoint configured: compose the message in the visitor's mail app. */
-	(function(){
-		var form=document.getElementById('contact-form');
-		if(!form||!form.dataset.mailto)return;
-		form.addEventListener('submit',function(e){
-			e.preventDefault();
-			var name=form.elements.name.value,email=form.elements.email.value,message=form.elements.message.value;
-			var body=message+'\n\n'+name+'\n'+email;
-			window.location.href='mailto:'+form.dataset.mailto+'?subject='+encodeURIComponent('Contact from '+name)+'&body='+encodeURIComponent(body);
-		});
-	})();
-</script>
-{% endunless %}
