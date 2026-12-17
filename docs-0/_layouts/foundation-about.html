@@ -1,0 +1,66 @@
+---
+layout: foundation
+---
+		<p class="crumb"><a href="{{ '/' | relative_url }}">selfdriven Foundation</a> / <a href="{{ '/#about' | relative_url }}">About</a> / {{ page.short_title }}</p>
+
+		<section class="hero" id="top">
+			<div class="hero-copy">
+				<p class="eyebrow">{{ page.eyebrow }}</p>
+				<h1{% if page.headline_long %} class="long"{% endif %}>{{ page.headline }}</h1>
+				{% if page.intro %}<p class="intro">{{ page.intro }}</p>{% endif %}
+			</div>
+			<div class="hero-media">
+				<div class="hero-art">
+					<img class="hero-photo" src="{{ page.hero.image | relative_url }}" fetchpriority="high" alt="{{ page.hero.alt | default: '' }}" width="{{ page.hero.width }}" height="{{ page.hero.height }}"{% if page.hero.position %} style="object-position:{{ page.hero.position }}"{% endif %} />
+					<span class="art-label">SELFDRIVEN / {{ page.short_title | upcase }}</span>
+				</div>
+			</div>
+		</section>
+
+		{% if page.cards %}
+		<section class="scope" aria-label="{{ page.cards_label | default: page.short_title }}">
+			<ul class="scope-list cols-{{ page.cards | size }}">
+				{% for card in page.cards %}
+				<li class="plain">
+					<span class="scope-num">{{ forloop.index | prepend: '0' }}</span>
+					{% if card.title %}<h2 class="card-title">{{ card.title }}</h2>{% endif %}
+					{% if card.text %}<p>{{ card.text }}</p>{% endif %}
+					{% if card.links %}
+					<div class="card-links">
+						{% for link in card.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} {% include arrow.html %}</a>
+						{% endfor %}
+					</div>
+					{% endif %}
+				</li>
+				{% endfor %}
+			</ul>
+		</section>
+		{% endif %}
+
+		{% if page.feature %}
+		<section class="feature" aria-labelledby="feature-title">
+			<div class="feature-media"><img src="{{ page.feature.image | relative_url }}" alt="{{ page.feature.alt | default: '' }}" width="{{ page.feature.width }}" height="{{ page.feature.height }}" loading="lazy" /></div>
+			<div class="feature-copy">
+				<h2 id="feature-title">{{ page.feature.heading }}</h2>
+				{% if page.feature.lead %}<p class="lead">{{ page.feature.lead }}</p>{% endif %}
+				{% if page.feature.items %}
+				<ul class="feature-list">
+					{% for item in page.feature.items %}<li>{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}</li>
+					{% endfor %}
+				</ul>
+				{% endif %}
+			</div>
+		</section>
+		{% endif %}
+
+		{% if page.banner %}
+		<section class="custom-banner cta-only">
+			<div><p class="eyebrow">selfdriven Foundation &middot; {{ page.short_title }}</p><h2{% if page.banner.long %} class="long"{% endif %}>{{ page.banner.heading }}</h2></div>
+			<div class="banner-copy"><a class="button light" href="{{ page.banner.url }}"{% unless page.banner.same_tab %} target="_blank" rel="noopener"{% endunless %}>{{ page.banner.label }} <span>{% include arrow.html %}</span></a></div>
+		</section>
+		{% endif %}
+
+		<nav class="page-nav" aria-label="About pages">
+			<a href="{{ '/#about' | relative_url }}">&larr; About the Foundation</a>
+			{% if page.next_url %}<a href="{{ page.next_url | relative_url }}">{{ page.next_title }} &rarr;</a>{% endif %}
+		</nav>

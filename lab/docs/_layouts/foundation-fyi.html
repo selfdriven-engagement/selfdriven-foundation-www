@@ -1,0 +1,13 @@
+---
+layout: foundation
+---
+		<p class="crumb"><a href="{{ '/' | relative_url }}">selfdriven Foundation</a> / {% if page.url == '/fyi' %}FYI{% else %}<a href="{{ '/fyi' | relative_url }}">FYI</a> / {{ page.short_title }}{% endif %}</p>
+
+		<div class="fyi">
+{{ content }}
+		</div>
+
+		<nav class="page-nav" aria-label="FYI pages">
+			{% if page.url == '/fyi' %}<a href="{{ '/' | relative_url }}">&larr; selfdriven Foundation</a>{% else %}<a href="{{ '/fyi#all-pages' | relative_url }}">&larr; All FYI pages</a>{% endif %}
+			{% if page.next_url %}<a href="{{ page.next_url | relative_url }}">{{ page.next_title }} &rarr;</a>{% endif %}
+		</nav>

@@ -1,0 +1,24 @@
+---
+layout: foundation
+title: "This page could not be found"
+permalink: /404.html
+description: "We're sorry, but the page you are looking for does not exist or may have been moved. Please return to the homepage or use the navigation menu to find what you're looking for."
+sitemap: false
+---
+		<section class="notice" id="top">
+			<p class="eyebrow">selfdriven Foundation</p>
+			<h1>404<span>.</span></h1>
+			<p>The page you are looking for doesn’t exist or has been moved.</p>
+			<p>Try replacing selfdriven.foundation with <a id="fyi-link" href="https://selfdriven.fyi">selfdriven.fyi</a>.</p>
+			<a class="button" href="{{ '/' | relative_url }}">Back to Home <span>{% include arrow.html %}</span></a>
+		</section>
+<script>
+	/* Point the selfdriven.fyi link at the same path that was requested here. */
+	(function(){
+		var link=document.getElementById('fyi-link');
+		var base={{ '/' | relative_url | jsonify }}.replace(/\/$/,'');
+		var path=window.location.pathname;
+		if(base&&path.indexOf(base)===0)path=path.slice(base.length);
+		if(link&&path&&path!=='/'&&path!=='/404.html')link.href='https://selfdriven.fyi'+path+window.location.search;
+	})();
+</script>

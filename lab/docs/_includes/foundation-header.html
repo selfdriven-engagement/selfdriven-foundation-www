@@ -1,0 +1,14 @@
+	<header class="header">
+		<a class="logo" href="{{ '/' | relative_url }}">
+			<img class="logo-foundation logo-light" src="{{ '/assets/img/selfdriven-logo-blackcurrant-transparent.svg' | relative_url }}" alt="selfdriven Foundation" width="196" height="44" />
+			<img class="logo-foundation logo-dark" src="{{ '/assets/img/selfdriven-logo-white-transparent.svg' | relative_url }}" alt="selfdriven Foundation" width="195" height="43" />
+		</a>
+		<nav class="nav" aria-label="Main navigation">
+			<a href="{{ '/#about' | relative_url }}"{% if page.url contains '/about/' %} aria-current="page"{% endif %}>About</a>
+			<a href="{{ '/#tools' | relative_url }}">Tools</a>
+			<a href="{{ '/fyi' | relative_url }}"{% if page.layout == 'foundation-fyi' %} aria-current="page"{% endif %}>FYI</a>
+			<a href="{{ '/#faqs' | relative_url }}">FAQs</a>
+			<a href="{{ '/team' | relative_url }}"{% if page.url == '/team' %} aria-current="page"{% endif %}>Team</a>
+			<a href="{{ '/contact' | relative_url }}"{% if page.url == '/contact' %} aria-current="page"{% endif %}>Contact</a>
+		</nav>
+	</header>

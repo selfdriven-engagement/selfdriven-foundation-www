@@ -1,0 +1,14 @@
+title: "selfdriven Foundation - Helping Communities Self-Actuate"
+description: "selfdriven community operating system designed for members, facilitators, educators, and organisations."
+context: "foundation"
+repo: "selfdriven-foundation"
+
+# url and baseurl are left unset on purpose. GitHub Pages fills them in at build time,
+# so the same build works at <org>.github.io/<repo>/ and, once CNAME is added, at the
+# custom domain. Every internal link goes through the relative_url filter.
+
+# Both forms (contact, newsletter) build an email to this address in the visitor's mail app.
+contact_email: "team@selfdriven.foundation"
+
+plugins:
+  - jekyll-sitemap

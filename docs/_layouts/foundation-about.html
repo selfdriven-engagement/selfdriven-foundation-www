@@ -27,7 +27,7 @@ layout: foundation
 					{% if card.text %}<p>{{ card.text }}</p>{% endif %}
 					{% if card.links %}
 					<div class="card-links">
-						{% for link in card.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} {% include arrow.html %}</a>
+						{% for link in card.links %}{% if link.url contains '://' %}<a href="{{ link.url }}" target="_blank" rel="noopener">{% else %}<a href="{{ link.url | relative_url }}">{% endif %}{{ link.label }} {% include arrow.html %}</a>
 						{% endfor %}
 					</div>
 					{% endif %}
@@ -45,7 +45,7 @@ layout: foundation
 				{% if page.feature.lead %}<p class="lead">{{ page.feature.lead }}</p>{% endif %}
 				{% if page.feature.items %}
 				<ul class="feature-list">
-					{% for item in page.feature.items %}<li>{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}</li>
+					{% for item in page.feature.items %}<li>{% if item.url contains '://' %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a>{% elsif item.url %}<a href="{{ item.url | relative_url }}">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}</li>
 					{% endfor %}
 				</ul>
 				{% endif %}
@@ -56,7 +56,7 @@ layout: foundation
 		{% if page.banner %}
 		<section class="custom-banner cta-only">
 			<div><p class="eyebrow">selfdriven Foundation &middot; {{ page.short_title }}</p><h2{% if page.banner.long %} class="long"{% endif %}>{{ page.banner.heading }}</h2></div>
-			<div class="banner-copy"><a class="button light" href="{{ page.banner.url }}"{% unless page.banner.same_tab %} target="_blank" rel="noopener"{% endunless %}>{{ page.banner.label }} <span>{% include arrow.html %}</span></a></div>
+			<div class="banner-copy">{% if page.banner.url contains '://' %}<a class="button light" href="{{ page.banner.url }}"{% unless page.banner.same_tab %} target="_blank" rel="noopener"{% endunless %}>{% else %}<a class="button light" href="{{ page.banner.url | relative_url }}">{% endif %}{{ page.banner.label }} <span>{% include arrow.html %}</span></a></div>
 		</section>
 		{% endif %}
 

@@ -1,0 +1,59 @@
+# Order is the order shown on /team. role_url is optional.
+- name: "Mark Byers"
+  role: "Founding Member & Tech"
+  photo: mark-byers.jpg
+  linkedin: "https://www.linkedin.com/in/marknbyers"
+- name: "Bence Lukacs"
+  role: "Strategic Partnerships & Community"
+  role_url: "https://selfdriven.foundation/community"
+  photo: bence-lukacs.jpg
+  linkedin: "https://linkedin.com/in/bencelukacs"
+- name: "Benjamin Heurich"
+  role: "Framework Research & Education"
+  role_url: "https://selfdriven.foundation/research"
+  photo: benjamin-heurich.jpg
+  linkedin: "https://linkedin.com/in/benjamin-heurich-171b7027"
+- name: "Damian Noonan"
+  role: "Information Frameworks"
+  role_url: "https://selfdriven.foundation/research"
+  photo: damian-noonan.jpg
+  linkedin: "https://www.linkedin.com/in/damian-noonan-9942891"
+- name: "Corinne Phillips"
+  role: "Research Support"
+  role_url: "https://selfdriven.foundation/identity"
+  photo: corinne-phillips.jpg
+  linkedin: "https://au.linkedin.com/company/selfdriven"
+- name: "Garry Golden"
+  role: "Strategy"
+  role_url: "https://selfdriven.foundation/on-boarding"
+  photo: garry-golden.jpg
+  linkedin: "https://www.linkedin.com/in/garrygolden"
+- name: "Maria F. Amigó"
+  role: "Learning Frameworks"
+  photo: maria-florencia-amigo.jpg
+  linkedin: "https://www.linkedin.com/in/mar%C3%ADa-florencia-amig%C3%B3"
+- name: "Mark Harricks"
+  role: "Product & Marketing"
+  photo: mark-harricks.jpg
+  linkedin: "https://www.linkedin.com/in/mark-harricks-46896726/"
+- name: "Peter Horsfall"
+  role: "Engagement & Processes"
+  role_url: "https://selfdriven.you"
+  photo: peter-horsfall.jpg
+  linkedin: "https://www.linkedin.com/in/peterhorsfall"
+- name: "Giau Vo"
+  role: "Protocols & Engagement"
+  photo: giau-vo.jpg
+  linkedin: "https://www.linkedin.com/in/giau-v-181842103"
+- name: "Milan Houter"
+  role: "Brand & Design"
+  photo: milan-houter.jpg
+  linkedin: "https://nl.linkedin.com/in/milanhouter"
+- name: "Simon De Rosa"
+  role: "Organisation"
+  photo: simon-de-rosa.jpg
+  linkedin: "https://www.linkedin.com/in/simon-de-rosa-2076497"
+- name: "Octo"
+  role: "Be Curious, Be Caring"
+  photo: octo.jpg
+  linkedin: "https://au.linkedin.com/company/selfdriven"

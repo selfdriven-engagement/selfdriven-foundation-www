@@ -16,6 +16,7 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
+	{% if page.layout == 'foundation-fyi' %}<link rel="stylesheet" href="{{ '/assets/css/fyi.css' | relative_url }}" />{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,5 +29,6 @@
 
 {% include foundation-footer.html %}
 <script src="{{ '/assets/js/forms.js' | relative_url }}" defer></script>
+{% if page.layout == 'foundation-fyi' %}<script src="{{ '/assets/js/fyi.js' | relative_url }}" defer></script>{% endif %}
 </body>
 </html>

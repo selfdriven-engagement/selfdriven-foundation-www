@@ -1,0 +1,12 @@
+		<section class="subscribe" aria-labelledby="subscribe-title">
+			<div class="subscribe-photo"><img src="{{ '/assets/img/photos/jeremy-mcknight-ix9I7kfMpcc.jpg' | relative_url }}" alt="" width="1400" height="934" loading="lazy" /></div>
+			<div class="subscribe-box">
+				<h2 id="subscribe-title">Join Our Newsletter for the Latest Updates &amp; Events</h2>
+				<form class="subscribe-form" action="mailto:{{ site.contact_email }}?subject=Newsletter%20subscription" method="post" enctype="text/plain" data-mailto="{{ site.contact_email }}" data-subject="Newsletter subscription" data-intro="Please add me to the selfdriven newsletter for the latest updates and events.">
+					<label class="visually-hidden" for="subscribe-email">Email address</label>
+					<input class="input" id="subscribe-email" type="email" name="email" data-label="Email" placeholder="Enter your email address" maxlength="256" autocomplete="email" required />
+					<button class="button" type="submit">Subscribe <span>{% include arrow.html %}</span></button>
+					<p class="form-status" role="status" hidden>Your email app should now be open with your subscription request ready to go — press send to finish. Nothing opened? Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+				</form>
+			</div>
+		</section>

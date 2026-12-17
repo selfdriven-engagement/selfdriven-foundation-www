@@ -1,0 +1,81 @@
+---
+layout: foundation
+title: "selfdriven Foundation - Team"
+permalink: /team
+description: "Selfdriven was founded to create a space where people learn by doing. Guided by purpose, supported by community, and rewarded by growth. We believe learning should be personal, deep, and lifelong."
+og_image: /assets/img/photos/seth-doyle-zf9_yiAekJs.jpg
+---
+		<section class="hero" id="top">
+			<div class="hero-copy">
+				<p class="eyebrow">Member-driven communities.</p>
+				<h1 class="long">Where our values, philosophy and energy come <em>together</em><span>.</span></h1>
+				<p class="intro">The selfdriven Foundation was created to help communities self-actuate. Guided by purpose, supported by community members and rewarded by growth.</p>
+			</div>
+			<div class="hero-media">
+				<div class="hero-art">
+					<img class="hero-photo" fetchpriority="high" src="{{ '/assets/img/photos/seth-doyle-zf9_yiAekJs.jpg' | relative_url }}" alt="" width="1400" height="933" style="object-position:62% 40%" />
+					<span class="art-label">SELFDRIVEN / TEAM</span>
+				</div>
+			</div>
+		</section>
+
+		<section class="scope" aria-label="What we believe">
+			<ul class="scope-list cols-4">
+				<li class="plain"><span class="scope-num">01</span><p class="statement-text">We believe authentic growth rarely follows a straight path — it unfolds in chaotic patterns shaped by introspection and experimentation.</p></li>
+				<li class="plain"><span class="scope-num">02</span><p class="statement-text">Communities thrive when purpose and growth are meaningful. That’s why we encourage community members to pursue projects that matter to them.</p></li>
+				<li class="plain"><span class="scope-num">03</span><p class="statement-text">Strong relationships foster deeper collaboration &amp; impact. Whether it’s a facilitator or peer, support plays a crucial role in keeping learners engaged.</p></li>
+				<li class="plain"><span class="scope-num">04</span><p class="statement-text">Reflection is key to a healthy community. Questioning underlying motives, and recognising even small steps of progress, community members begin to make sense of their journey.</p></li>
+			</ul>
+		</section>
+
+		<section class="layers" id="values" aria-labelledby="values-title">
+			<div class="layers-head">
+				<div><p class="eyebrow">selfdriven Foundation</p><h2 id="values-title">Our Core <span>Values</span>.</h2></div>
+			</div>
+			<ol class="layer-list">
+				<li class="layer">
+					<span class="layer-step">01</span>
+					<h3>Curiosity</h3>
+					<p>We believe curiosity is a spark for growth. When community members are encouraged to ask questions, explore new perspectives, and follow their interests, growth becomes natural and powerful.</p>
+				</li>
+				<li class="layer">
+					<span class="layer-step">02</span>
+					<h3>Connection</h3>
+					<p>Activity doesn’t happen in isolation. selfdriven puts relationships at the centre. Communities are strengthened by collaboration, dialogue, and support systems that help people feel seen, heard, and valued.</p>
+				</li>
+				<li class="layer">
+					<span class="layer-step">03</span>
+					<h3>Reflection</h3>
+					<p>Community is about more than getting stuff done — it’s about understanding. Reflection helps community members share what they’ve experienced, recognise patterns, and develop self-awareness as a collective. That’s why we embed moments of pause, feedback, and meaning-making into every community project.</p>
+				</li>
+				<li class="layer">
+					<span class="layer-step">04</span>
+					<h3>Growth</h3>
+					<p>Growth is not a straight line — it’s full of starts, stops, and surprising turns. We value grit, experimentation, and progress over perfection.</p>
+				</li>
+			</ol>
+		</section>
+
+		<section class="scope hub" id="team" aria-labelledby="team-title">
+			<div class="team-grid">
+				<div class="team-intro">
+					<p class="eyebrow">The Foundation</p>
+					<h2 id="team-title">The <em>Team</em><span>.</span></h2>
+					<p>The foundation team is a collective of people passionate about the value of community – with a particular focus on education and its capacity to create a least-harmful society.</p>
+					<a class="text-link" href="{{ '/team-members' | relative_url }}">About the team structure {% include arrow.html %}</a>
+				</div>
+				{% for member in site.data.team %}
+				<article class="member">
+					<img class="member-photo" src="{{ '/assets/img/team/' | append: member.photo | relative_url }}" alt="{{ member.name | escape }}" width="640" height="640" loading="lazy" />
+					<h3>{{ member.name | escape }}</h3>
+					<p class="member-role">{% if member.role_url %}<a href="{{ member.role_url }}">{{ member.role | escape }}</a>{% else %}{{ member.role | escape }}{% endif %}</p>
+					<a class="text-link" href="{{ member.linkedin }}" target="_blank" rel="noopener" aria-label="{{ member.name | escape }} on LinkedIn">LinkedIn {% include arrow.html %}</a>
+				</article>
+				{% endfor %}
+			</div>
+		</section>
+
+		<section class="custom-banner cta-only">
+			<div><p class="eyebrow">selfdriven Foundation &middot; Team</p><h2>Unlock Your Community’s Potential.</h2></div>
+			<div class="banner-copy"><a class="button light" href="{{ '/contact' | relative_url }}">Activate your community <span>{% include arrow.html %}</span></a></div>
+		</section>

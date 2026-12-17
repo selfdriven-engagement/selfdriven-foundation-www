@@ -1,0 +1,30 @@
+---
+layout: foundation
+title: "selfdriven Foundation - Contact"
+permalink: /contact
+description: "Have questions, ideas, or partnership opportunities? We’d love to hear from you. Whether you're curious about our technology, want to learn more about our projects, or simply want to connect, reach out to us today. Our team is here to assist you!"
+---
+		<section class="contact-grid" id="top">
+			<div class="contact-copy">
+				<p class="eyebrow">selfdriven Foundation &middot; Contact</p>
+				<h1>Get in <em>Touch</em><span>.</span></h1>
+				<p class="intro">Have a question, idea, or just want to say hello? We’d love to hear from you. Reach out to the selfdriven foundation team and we’ll get back to you as soon as possible.</p>
+				<ul class="scope-list single link-list">
+					<li><a class="link-row" href="https://selfdriven.services" target="_blank" rel="noopener"><span><strong>Services Team</strong><small>selfdriven.services</small></span>{% include arrow.html %}</a></li>
+					<li><a class="link-row" href="https://x.com/selfdrivenF" target="_blank" rel="noopener"><span><strong>@selfdrivenF</strong><small>x.com</small></span>{% include arrow.html %}</a></li>
+					<li><a class="link-row" href="https://discord.gg/hGREt58wqW" target="_blank" rel="noopener"><span><strong>Discord</strong><small>discord.gg</small></span>{% include arrow.html %}</a></li>
+				</ul>
+			</div>
+			<div class="form-panel">
+				<form id="contact-form" action="mailto:{{ site.contact_email }}?subject=Website%20enquiry" method="post" enctype="text/plain" data-mailto="{{ site.contact_email }}" data-subject="Website enquiry">
+					<div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" data-label="Name" type="text" maxlength="256" placeholder="Enter your full name" autocomplete="name" required /></div>
+					<div class="field"><label for="email">Email address</label><input class="input" id="email" name="email" data-label="Email" type="email" maxlength="256" placeholder="Enter your email address" autocomplete="email" required /></div>
+					<div class="field"><label for="message">Message</label><textarea class="input" id="message" name="message" maxlength="1200" placeholder="Type your message here" required></textarea></div>
+					<div class="form-foot">
+						<button class="button light" type="submit">Get in Touch <span>{% include arrow.html %}</span></button>
+						<p class="form-note">By submitting the form, you agree with our <a href="/legal/privacy-policy">Privacy</a> and <a href="/legal/terms-of-service">Terms</a>.</p>
+					</div>
+					<p class="form-status" role="status" hidden>Your email app should now be open with your message ready to go — press send to finish. Nothing opened? Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+				</form>
+			</div>
+		</section>
