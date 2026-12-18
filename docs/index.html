@@ -1,239 +1,532 @@
 ---
-layout: foundation
-title: "selfdriven Foundation - Helping Communities Self-Actuate"
-description: "selfdriven community operating system designed for members, facilitators, educators, and organisations."
+layout: foundation-fyi
+title: "selfdriven Foundation - FYI"
+short_title: "FYI"
+permalink: /fyi
+description: "Learning & Organisational Frameworks for Self-Actuation"
+og_image: /assets/fyi/img/entityos.png
 ---
-		<section class="hero" id="top">
-			<div class="hero-copy">
-				<p class="eyebrow">selfdriven &middot; Foundation</p>
-				<h1>The <em>Foundation</em><span>.</span></h1>
-				<p class="intro">Using first-principles research, design and development to help communities build practical skills, measure growth, and work together toward shared goals. It’s where real-world activity, growth, accountability, and collaboration come together.</p>
-				<a class="button" href="https://www.selfdriven.community" target="_blank" rel="noopener">Self-Actuate Your Community <span>{% include arrow.html %}</span></a>
-				<a class="text-link" href="#about">Or start with what the Foundation is about</a>
-			</div>
-			<div class="hero-media">
-				<a class="hero-art" href="https://www.selfdriven.community" target="_blank" rel="noopener">
-					<span class="ward" aria-hidden="true">
-						<svg viewBox="0 0 600 470" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" focusable="false">
-							<rect width="600" height="470" style="fill:var(--panel)"/>
-							{% for i in (0..20) %}<line class="grid-line" x1="{{ i | times: 30 }}" y1="0" x2="{{ i | times: 30 }}" y2="470"/>{% endfor %}{% for i in (0..15) %}<line class="grid-line" x1="0" y1="{{ i | times: 30 }}" x2="600" y2="{{ i | times: 30 }}"/>{% endfor %}
-							<text class="readout-label" x="110" y="118">COMMUNITY</text>
-							<text class="readout" x="110" y="160" font-size="44" font-weight="600">Self-actuating</text>
-							<circle class="cycle-ring" cx="300" cy="305" r="84"/>
-							<path class="trace-glow" d="M300,221 A84,84 0 1 1 216,305"/>
-							<path class="trace" d="M300,221 A84,84 0 1 1 216,305"/>
-							<circle class="kel-node anchored" cx="300" cy="221" r="8"/>
-							<circle class="kel-node anchored" cx="384" cy="305" r="8"/>
-							<circle class="kel-node anchored" cx="300" cy="389" r="8"/>
-							<circle class="kel-node" cx="216" cy="305" r="8"/>
-							<circle class="cycle-core" cx="300" cy="305" r="26"/>
-							<circle class="pulse" cx="300" cy="305" r="8"/>
-							<text class="kel-tag" x="300" y="203" text-anchor="middle">activity</text>
-							<text class="kel-tag" x="402" y="309">growth</text>
-							<text class="kel-tag" x="300" y="415" text-anchor="middle">accountability</text>
-							<text class="kel-tag" x="198" y="309" text-anchor="end">collaboration</text>
-						</svg>
-					</span>
-					<img class="hero-photo" fetchpriority="high" src="{{ '/assets/img/photos/selfdriven-face.jpg' | relative_url }}" alt="" width="1400" height="788" style="object-position:64% 50%" />
-					<span class="art-label">SELFDRIVEN / FOUNDATION</span>
-					<span class="art-foot">Helping Communities Self-Actuate <span>{% include arrow.html %}</span></span>
-				</a>
-			</div>
-		</section>
 
-		<div class="values">
-			<span>Activity</span>
-			<span>Growth</span>
-			<span>Accountability</span>
-			<span>Collaboration</span>
+<!-- WELCOME -->
+	<section data-jarallax="" data-speed=".8" class="py-4 pt-0 overlay bg-cover jarallax">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-12 text-center mt-7">
+
+					<!-- Text -->
+					<h1 class="mb-2 display-3 fw-bolder text-dark mt-0 d-none d-sm-block">
+						Helping Communities Self-Actuate<span>.</span>
+					</h1>
+
+					<h1 class="mb-2 fw-bolder text-dark mt-0 d-sm-none d-block" style="font-size: 2.6rem;">
+						Helping<br>Communities<br>Self-Actuate<span>.</span>
+					</h1>
+
+					<div class="d-none mt-4 lead mb-0 text-secondary w-md-75 mx-auto">
+						Learning &amp; Organisational Frameworks for Self-Actuation
+					</div>
+
+					<div class="d-none mt-6 fw-bolder lead mb-0 text-secondary w-md-75 mx-auto">
+						<a href="{{ '/research' | relative_url }}" class="fw-bolder btn btn-primary" style="width: 120px;">Research</a> <a href="{{ '/tech' | relative_url }}" class="ms-2 fw-bolder btn btn-primary" style="width: 120px;">Tech</a>
+					</div>
+
+				</div>
+			</div> <!-- / .row -->
+		</div> <!-- / .container -->
+	</section>
+
+	<section data-jarallax="" data-speed=".8" class="pt-0 mb-8 overlay bg-cover jarallax">
+		<div class="container mt-2">
+			<div class="row mb-6">
+				<div class="col-12 col-md-6 mt-2">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/protocol-for-change' | relative_url }}" class="fw-bolder text-dark">Protocol for Change</a></h1>
+						</div>
+						<div class="my-2 px-6 lead text-secondary">
+							A change in the way we organise, learn &amp; collaborate
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-2 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/the-shift' | relative_url }}" class="fw-bolder text-dark">
+								The Shift</a></h1>
+						</div>
+						<div class="my-2 px-6 lead text-secondary">
+							Shifting control back to us as individuals
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/apps' | relative_url }}" class="fw-bolder text-dark">Organisation</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							Get organised with Apps
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/learning' | relative_url }}" class="fw-bolder text-dark">Learning</a>
+							</h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							A framework for developing agency
+						</div>
+					</div>
+				</div>
+
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="https://selfdriven.community" target="_blank" rel="noopener" class="fw-bolder text-dark">Community</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							Bring your community to life
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="https://selfdriven.community" target="_blank" rel="noopener" class="text-sub">selfdriven.community</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="https://selfdriven.school" target="_blank" rel="noopener" class="fw-bolder text-dark">School</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							Bring your school to life
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="https://selfdriven.school" target="_blank" rel="noopener" class="text-sub">selfdriven.school</a>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<div class="row mb-0">
+				<div class="col-12 mt-2 text-center text-secondary">
+					<h2 class="fw-bolder mb-7" style="color: var(--fyi-accent) !important;">Supported By</h2>
+				</div>
+			</div>
+
+			<div class="row mb-6">
+
+
+				<div class="col-12 col-md-6 mt-0 mt-md-0">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2">
+								<a href="https://skillzeb.io" target="_blank" rel="noopener" class="fw-bolder text-dark">
+									Templates
+								</a>
+							</h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 Discover &amp; share templates based on a common standard
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="https://skillzeb.io" target="_blank" rel="noopener" class="text-sub">skillzeb.io</a>
+						</div>
+
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7 mt-md-0">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2">
+								<a href="{{ '/octomics' | relative_url }}" class="fw-bolder text-dark">
+									Octomics
+								</a>
+							</h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 Community-verified activity and growth as a path to useful resources
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/octomics' | relative_url }}" class="text-sub">octomics.io</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2">
+								<a href="https://selfdriven.services" target="_blank" rel="noopener" class="fw-bolder text-dark">
+									Services
+								</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 Professional and cloud services to help communities self-actuate.
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="https://selfdriven.services" target="_blank" rel="noopener" class="text-sub">selfdriven.services</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2">
+								<a href="https://selfdriven.education" target="_blank" rel="noopener" class="fw-bolder text-dark">
+									Guides
+								</a>
+							</h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 Guides for on-boarding &amp; usage
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/on-boarding' | relative_url }}" class="text-sub">On Boarding</a> | <a href="https://selfdriven.education" target="_blank" rel="noopener" class="text-sub">selfdriven.education</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="https://selfdriven.tech" target="_blank" rel="noopener" class="fw-bolder text-dark">Tech</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 The tech &amp; frameworks powering selfdriven
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/apps' | relative_url }}" target="_blank" rel="noopener" class="text-sub">Apps &amp; API</a> | <a href="https://selfdriven.tech" target="_blank" rel="noopener" class="text-sub">selfdriven.tech</a> | <a href="https://selfdriven.id" target="_blank" rel="noopener" class="text-sub">selfdriven.id</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="https://selfdriven.ai" target="_blank" rel="noopener" class="fw-bolder text-dark">AI</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 Generative AI as an organisational &amp; learning partner
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/cog-assist' | relative_url }}" class="text-sub">Cog Assist</a> | <a href="https://selfdriven.ai" target="_blank" rel="noopener" class="text-sub">selfdriven.ai</a> | <a href="https://heyocto.ai/about" class="text-sub">heyOcto.ai</a> 
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<div class="row mb-0">
+				<div class="col-12 mt-2 text-center text-secondary">
+					<h2 class="fw-bolder mb-7" style="color: var(--fyi-accent) !important;">Built On</h2>
+				</div>
+			</div>
+			<div class="row mb-6">
+				<div class="col-12 col-md-6 mt-0">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="https://entityos.cloud" target="_blank" rel="noopener" class="text-dark" aria-label="entityos.cloud"><img alt="" src="{{ '/assets/fyi/img/entityos.png' | relative_url }}" class="img-fluid" style="height:46px;"></a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							 Permissioned Internet Services
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="https://entityos.cloud" target="_blank" rel="noopener" class="text-sub">entityos.cloud</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-0 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="https://entityos.cloud" target="_blank" rel="noopener" class="text-dark" aria-label="entityos.cloud"><img alt="" src="{{ '/assets/fyi/img/cardano.png' | relative_url }}" class="img-fluid" style="height:46px;"></a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							Permissionless Internet Services
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/on-chain' | relative_url }}" class="text-sub">Why Cardano</a> | <a href="{{ '/intro-cardano' | relative_url }}" class="text-sub">Hello Cardano!</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row mb-0">
+				<div class="col-12 mt-2 text-center text-secondary">
+					<h2 class="fw-bolder mb-7" style="color: var(--fyi-accent) !important;">About Us</h2>
+				</div>
+			</div>
+			<div class="row mb-6">
+					<div class="col-12 col-md-12 mt-0">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/octo' | relative_url }}" class="text-dark">Octo</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							Say Hello to Octo!
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-md-6 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/team-members' | relative_url }}" class="text-dark">Team</a></h1>
+						</div>
+						<div class="my-2 px-2 lead text-secondary">
+							A collective of people passionate about helping communities self-actuate
+						</div>
+							<div class="my-2 px-4 text-sub">
+							<a href="{{ '/team-members' | relative_url }}" class="text-sub">Meet the Team</a> | <a href="{{ '/team-members' | relative_url }}#areas-of-focus" class="text-sub">Areas of Focus</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-7 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/connect' | relative_url }}" class="text-dark">Say Hello</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							We love working with passionate people and organisations
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/connect' | relative_url }}" class="text-sub">Connect</a> | <a href="{{ '/collaboration' | relative_url }}" class="text-sub">Collaboration</a> | <a href="{{ '/community' | relative_url }}" class="text-sub">Community</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-7 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/research' | relative_url }}" class="text-dark">Research</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							A first principles approach to research
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/research' | relative_url }}" class="text-sub">selfdriven Research</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-7 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/roadmap' | relative_url }}" class="text-dark">Roadmap</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							The selfdriven plan &amp; updates
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/roadmap' | relative_url }}" class="text-sub">Roadmap</a> | <a href="{{ '/roadmap' | relative_url }}#updates" class="text-sub">Updates</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-7 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/governance' | relative_url }}" class="fw-bolder text-dark">Governance</a></h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							How we improve and make decisions together
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/tokenomics' | relative_url }}" class="text-sub">Tokenomics</a> | <a href="{{ '/organisation' | relative_url }}" class="text-sub">Our Organisation</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 mt-md-7 mt-7">
+					<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+						<div>
+							<h1 class="fw-bolder text-dark mb-2"><a href="{{ '/energy' | relative_url }}" class="fw-bolder text-dark">Energy</a>
+							</h1>
+						</div>
+						<div class="my-2 px-4 lead text-secondary">
+							Sources of energy for an active community
+						</div>
+						<div class="my-2 px-4 text-sub">
+							<a href="{{ '/energy' | relative_url }}#funding" class="text-sub">selfdriven Funding</a> | <a href="{{ '/launch' | relative_url }}" class="text-sub">Launch</a>
+						</div>
+					</div>
+				</div>
+
+
+			</div>
+
+				<div class="row mb-0">
+			<div class="col-12 mt-2 text-center text-secondary">
+				<h2 class="fw-bolder mb-7" style="color: var(--fyi-accent) !important;">Projects We Support</h2>
+			</div>
+		</div>
+		<div class="row mb-6">
+			<div class="col-12 col-md-6 mt-0">
+				<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+					<div>
+						<h1 class="fw-bolder text-dark mb-2"><a href="https://dsociety.io" target="_blank" rel="noopener" class="text-dark">dSociety</a></h1>
+					</div>
+					<div class="my-2 px-4 lead text-secondary">
+							We have an opportunity to decentralise &amp; rehumanise our society
+						</div>
+					<div class="my-2 px-4 text-sub">
+						<a href="https://dsociety.io" target="_blank" rel="noopener" class="text-sub">dsociety.io</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 mt-7 mt-md-0">
+				<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+					<div>
+						<h1 class="fw-bolder text-dark mb-2"><a href="https://dgov.education" target="_blank" rel="noopener" class="text-dark">dGov Education</a></h1>
+					</div>
+					<div class="my-2 px-4 lead text-secondary">
+						An education platform for Cardano decentralised governance
+					</div>
+					<div class="my-2 px-4 text-sub">
+						<a href="https://dgov.education" target="_blank" rel="noopener" class="text-sub">dgov.education</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 mt-7">
+				<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+					<div>
+						<h1 class="fw-bolder text-dark mb-2"><a href="https://drep.tools" target="_blank" rel="noopener" class="text-dark">dRep Tools</a></h1>
+					</div>
+					<div class="my-2 px-4 lead text-secondary">
+						Tools to help Cardano dReps
+					</div>
+					<div class="my-2 px-4 text-sub">
+						<a href="https://drep.tools" target="_blank" rel="noopener" class="text-sub">drep.tools</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 mt-7">
+				<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+					<div>
+						<h1 class="fw-bolder text-dark mb-2"><a href="https://cardano.build" target="_blank" rel="noopener" class="text-dark">Cardano.Build</a></h1>
+					</div>
+					<div class="my-2 px-2 lead text-secondary">
+						An index of Cardano tech resources
+					</div>
+					<div class="my-2 px-4 text-sub">
+						<a href="https://cardano.build" target="_blank" rel="noopener" class="text-sub">cardano.build</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 mt-7">
+				<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+					<div>
+						<h1 class="fw-bolder text-dark mb-2"><a href="https://cardanowallets.io" target="_blank" rel="noopener" class="text-dark">CardanoWallets</a></h1>
+					</div>
+					<div class="my-2 px-4 lead text-secondary">
+						A list of well-known Cardano wallets
+					</div>
+					<div class="my-2 px-4 text-sub">
+						<a href="https://cardanowallets.io" target="_blank" rel="noopener" class="text-sub">cardanowallets.io</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 mt-7">
+				<div class="h-100 border border-1 h-100 border border-1 border-dark p-4 rounded-4 text-center p-4 rounded-4 text-center">
+					<div>
+						<h1 class="fw-bolder text-dark mb-2"><a href="https://cardano.ninja" target="_blank" rel="noopener" class="text-dark">Cardano Ninja</a></h1>
+					</div>
+					<div class="my-2 px-2 lead text-secondary">
+						Helping with Cardano community safety
+					</div>
+					<div class="my-2 px-4 text-sub">
+						<a href="https://cardano.ninja" target="_blank" rel="noopener" class="text-sub">cardano.ninja</a>
+					</div>
+				</div>
+			</div>
+
 		</div>
 
-		<section class="statement tight" id="about" aria-labelledby="about-title">
-			<div class="statement-main">
-				<p class="eyebrow">About</p>
-				<h2 id="about-title">Focused on communities that value growth and <em>self-actualisation</em><span>.</span></h2>
-			</div>
-			<div class="statement-side">
-				<p>Traditional top-down systems rarely unlock a community’s full potential.</p>
-				<p>selfdriven flips that model—giving communities the tools, insight, and agency to self-actuate, working together, and turn shared goals into lived outcomes.</p>
-			</div>
-		</section>
+		</div>
+	</section>
 
-		<section class="disciplines" aria-label="About the Foundation">
-			<div class="discipline-grid five">
-				<article class="discipline">
-					<a class="discipline-art tile-dark" href="{{ '/about/octo' | relative_url }}" tabindex="-1" aria-hidden="true">
-						<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An octopus drawn as a round head with eight arms reaching out">
-							<text class="svg-title" x="0" y="34" fill="#ffffff">Hello</text>
-							<text class="svg-label" x="0" y="60" fill="#ffffff" opacity=".6">BE CURIOUS, BE CARING</text>
-							<path d="M155.6,120.9 Q90,112 40,150 M160.1,128.7 Q112,128 84,172 M167,134.5 Q138,146 124,182 M175.5,137.6 Q164,160 160,186 M184.5,137.6 Q196,160 200,186 M193,134.5 Q222,146 236,182 M199.9,128.7 Q248,128 276,172 M204.4,120.9 Q270,112 320,150" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
-							<circle cx="180" cy="112" r="26" style="fill:var(--tile-dark)" stroke="#ffffff" stroke-width="2.5"/>
-							<circle cx="170" cy="115" r="3.6" style="fill:var(--orange)"/>
-							<circle cx="190" cy="115" r="3.6" style="fill:var(--orange)"/>
-							<circle cx="40" cy="150" r="5" fill="#ffffff"/><circle cx="84" cy="172" r="5" fill="#ffffff"/><circle cx="124" cy="182" r="5" fill="#ffffff"/><circle cx="160" cy="186" r="5" fill="#ffffff"/><circle cx="200" cy="186" r="5" fill="#ffffff"/><circle cx="236" cy="182" r="5" fill="#ffffff"/><circle cx="276" cy="172" r="5" fill="#ffffff"/><circle cx="320" cy="150" r="5" fill="#ffffff"/>
-							<text class="svg-tick" x="0" y="214" fill="#ffffff">Curious</text>
-							<text class="svg-tick" x="360" y="214" fill="#ffffff" text-anchor="end">Caring</text>
-						</svg>
-					</a>
-					<h3><a href="{{ '/about/octo' | relative_url }}">Octo</a></h3>
-					<p>I’m a developing AI assistant, aiming to support learners &amp; learning partners using the research and outcomes.</p>
-					<ul class="roles"><li>Be Curious</li><li>Be Caring</li><li>Cognitive Assistance</li></ul>
-					<a class="text-link" href="{{ '/about/octo' | relative_url }}">Say Hello to Octo {% include arrow.html %}</a>
-				</article>
-				<article class="discipline">
-					<a class="discipline-art tile-green" href="{{ '/about/research' | relative_url }}" tabindex="-1" aria-hidden="true">
-						<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Many inputs converging on a document, reviewed by a working group and validated">
-							<text class="svg-title" x="0" y="34" fill="#ffffff">Value?</text>
-							<text class="svg-label" x="0" y="60" fill="#ffffff" opacity=".6">IT’S TIME TO BE HUMAN AGAIN</text>
-							<path d="M8,104 L84,136 M8,120 L84,136 M8,136 L84,136 M8,152 L84,136 M8,168 L84,136" stroke="#ffffff" stroke-width="2" opacity=".7"/>
-							<circle cx="8" cy="104" r="4" fill="#ffffff"/><circle cx="8" cy="120" r="4" fill="#ffffff"/><circle cx="8" cy="136" r="4" fill="#ffffff"/><circle cx="8" cy="152" r="4" fill="#ffffff"/><circle cx="8" cy="168" r="4" fill="#ffffff"/>
-							<path d="M84,136 H140 M196,136 H226 M274,136 H308" stroke="#ffffff" stroke-width="3"/>
-							<circle cx="84" cy="136" r="7" fill="#ffffff"/>
-							<rect x="140" y="102" width="56" height="68" rx="4" fill="#ffffff" opacity=".92"/>
-							<path d="M150,120h36 M150,133h28 M150,146h34" stroke="#286647" stroke-width="3" stroke-linecap="round"/>
-							<circle cx="236" cy="136" r="11" style="fill:var(--tile-green)" stroke="#ffffff" stroke-width="2.5"/>
-							<circle cx="250" cy="136" r="11" style="fill:var(--tile-green)" stroke="#ffffff" stroke-width="2.5"/>
-							<circle cx="264" cy="136" r="11" style="fill:var(--tile-green)" stroke="#ffffff" stroke-width="2.5"/>
-							<circle cx="330" cy="136" r="22" style="fill:var(--orange)"/>
-							<path d="M320,136 l7,7 l13,-14" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-							<text class="svg-tick" x="0" y="214" fill="#ffffff">Inputs</text>
-							<text class="svg-tick" x="168" y="214" fill="#ffffff" text-anchor="middle">Validation</text>
-							<text class="svg-tick" x="360" y="214" fill="#ffffff" text-anchor="end">Working groups</text>
-						</svg>
-					</a>
-					<h3><a href="{{ '/about/research' | relative_url }}">Research</a></h3>
-					<p>The community research and inputs that shape selfdriven and its value to society.</p>
-					<ul class="roles"><li>Inputs</li><li>Validation</li><li>Working Groups</li></ul>
-					<a class="text-link" href="{{ '/about/research' | relative_url }}">Are we adding value? {% include arrow.html %}</a>
-				</article>
-				<article class="discipline">
-					<a class="discipline-art tile-lilac" href="{{ '/about/roadmap' | relative_url }}" tabindex="-1" aria-hidden="true">
-						<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A winding path through four numbered zones">
-							<text class="svg-title" x="0" y="34" fill="#24202a">Plan</text>
-							<text class="svg-label" x="0" y="60" fill="#24202a" opacity=".65">THE SELFDRIVEN PLAN &amp; UPDATES</text>
-							<path d="M0,152 H32 C84,152 84,112 136,112 C184,112 184,152 232,152 C280,152 280,112 328,112" fill="none" stroke="#24202a" stroke-width="2.5"/>
-							<path d="M328,112 H360" fill="none" stroke="#24202a" stroke-width="2.5" stroke-dasharray="5 5"/>
-							<circle cx="32" cy="152" r="13" fill="#24202a"/><circle cx="136" cy="112" r="13" fill="#24202a"/><circle cx="232" cy="152" r="13" fill="#24202a"/><circle cx="328" cy="112" r="13" style="fill:var(--orange)"/>
-							<g font-family="Space Grotesk, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle"><text x="32" y="156.5" fill="#b8a8f0">1</text><text x="136" y="116.5" fill="#b8a8f0">2</text><text x="232" y="156.5" fill="#b8a8f0">3</text><text x="328" y="116.5" fill="#ffffff">4</text></g>
-							<text class="svg-tick" x="0" y="214" fill="#24202a">Direction</text>
-							<text class="svg-tick" x="136" y="214" fill="#24202a" text-anchor="middle">Lab</text>
-							<text class="svg-tick" x="232" y="214" fill="#24202a" text-anchor="middle">Engagement</text>
-							<text class="svg-tick" x="360" y="214" fill="#24202a" text-anchor="end">Operations</text>
-						</svg>
-					</a>
-					<h3><a href="{{ '/about/roadmap' | relative_url }}">Roadmap</a></h3>
-					<p>The organisation and planning are based on the following four zones.</p>
-					<ul class="roles"><li>Direction</li><li>Lab</li><li>Engagement</li><li>Operations</li></ul>
-					<a class="text-link" href="{{ '/about/roadmap' | relative_url }}">There’s a lot going on! {% include arrow.html %}</a>
-				</article>
-				<article class="discipline">
-					<a class="discipline-art tile-dark" href="{{ '/about/governance' | relative_url }}" tabindex="-1" aria-hidden="true">
-						<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eight members around a table, each connected to a shared decision at the centre">
-							<text class="svg-title" x="0" y="34" fill="#ffffff">Together</text>
-							<text class="svg-label" x="0" y="60" fill="#ffffff" opacity=".6">HOW WE MAKE DECISIONS</text>
-							<ellipse cx="180" cy="136" rx="150" ry="42" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4 6" opacity=".4"/>
-							<path d="M330,136 L180,136 M286,165.7 L180,136 M180,178 L180,136 M74,165.7 L180,136 M30,136 L180,136 M74,106.3 L180,136 M180,94 L180,136 M286,106.3 L180,136" stroke="#ffffff" stroke-width="2" opacity=".75"/>
-							<circle cx="330" cy="136" r="7" fill="#ffffff"/><circle cx="286" cy="165.7" r="7" fill="#ffffff"/><circle cx="180" cy="178" r="7" fill="#ffffff"/><circle cx="74" cy="165.7" r="7" fill="#ffffff"/><circle cx="30" cy="136" r="7" fill="#ffffff"/><circle cx="74" cy="106.3" r="7" fill="#ffffff"/><circle cx="180" cy="94" r="7" fill="#ffffff"/><circle cx="286" cy="106.3" r="7" fill="#ffffff"/>
-							<circle cx="180" cy="136" r="22" style="fill:var(--orange)"/>
-							<path d="M170,136 l7,7 l13,-14" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-							<text class="svg-tick" x="0" y="214" fill="#ffffff">Self</text>
-							<text class="svg-tick" x="180" y="214" fill="#ffffff" text-anchor="middle">Decisions</text>
-							<text class="svg-tick" x="360" y="214" fill="#ffffff" text-anchor="end">Communities</text>
-						</svg>
-					</a>
-					<h3><a href="{{ '/about/governance' | relative_url }}">Governance</a></h3>
-					<p>How we understand ourselves &amp; make decisions. How the selfdriven community improves itself as a protocol/framework.</p>
-					<ul class="roles"><li>Organisation</li><li>Tokenomics</li><li>Community</li></ul>
-					<a class="text-link" href="{{ '/about/governance' | relative_url }}">The governance journey continues {% include arrow.html %}</a>
-				</article>
-				<article class="discipline">
-					<a class="discipline-art tile-green" href="{{ '/about/energy' | relative_url }}" tabindex="-1" aria-hidden="true">
-						<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A person and a charged battery both feeding community activity">
-							<text class="svg-title" x="0" y="34" fill="#ffffff">Sources</text>
-							<text class="svg-label" x="0" y="60" fill="#ffffff" opacity=".6">ACTIVE &amp; PASSIVE</text>
-							<path d="M44,136 H132 M222,136 H308" stroke="#ffffff" stroke-width="3"/>
-							<circle cx="22" cy="122" r="10" fill="#ffffff"/>
-							<path d="M4,160 a18,16 0 0 1 36,0 z" fill="#ffffff"/>
-							<rect x="132" y="113" width="84" height="46" rx="7" fill="none" stroke="#ffffff" stroke-width="2.5"/>
-							<rect x="216" y="127" width="6" height="18" rx="2" fill="#ffffff"/>
-							<rect x="141" y="122" width="14" height="28" rx="2" fill="#ffffff"/><rect x="160" y="122" width="14" height="28" rx="2" fill="#ffffff"/><rect x="179" y="122" width="14" height="28" rx="2" fill="#ffffff"/><rect x="198" y="122" width="10" height="28" rx="2" fill="#ffffff" opacity=".35"/>
-							<circle cx="330" cy="136" r="22" style="fill:var(--orange)"/>
-							<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" transform="translate(316.8,122.8) scale(1.1)" fill="#ffffff"/>
-							<text class="svg-tick" x="0" y="214" fill="#ffffff">Active</text>
-							<text class="svg-tick" x="177" y="214" fill="#ffffff" text-anchor="middle">Passive</text>
-							<text class="svg-tick" x="360" y="214" fill="#ffffff" text-anchor="end">Activity</text>
-						</svg>
-					</a>
-					<h3><a href="{{ '/about/energy' | relative_url }}">Energy</a></h3>
-					<p>An active community needs a source of energy, which can come in two main forms. Human energy &amp; accumulated stored energy.</p>
-					<ul class="roles"><li>Active Energy</li><li>Passive Energy</li><li>Funding</li></ul>
-					<a class="text-link" href="{{ '/about/energy' | relative_url }}">Your Energy {% include arrow.html %}</a>
-				</article>
-			</div>
-		</section>
-
-		<section class="layers" id="tools" aria-labelledby="tools-title">
-			<div class="layers-head">
-				<div><p class="eyebrow">Tools</p><h2 class="long" id="tools-title">The selfdriven Foundation builds <span>tools</span> that empower your community to take control of its journey, organising, growing, and evolving in ways that align with shared community values.</h2></div>
-				<p>With organisational projects and AI assistance, selfdriven helps bridge the gap between where you are now and where you can go.</p>
-			</div>
-			<ol class="layer-list">
-				<li class="layer has-photo">
-					<span class="layer-step">01</span>
-					<h3>selfdrivenOS</h3>
-					<p><strong>The Organisational System.</strong> We believe that growth is more powerful when we support each other. Our platform supports communities that are committed to self-actuation. Through collaboration, shared experiences, and mutual encouragement, communities can create a space where everyone can thrive together.</p>
-					<img class="layer-photo" src="{{ '/assets/img/photos/brooke-cagle-g1Kr4Ozfoac.jpg' | relative_url }}" alt="" width="960" height="640" loading="lazy" />
-				</li>
-				<li class="layer has-photo">
-					<span class="layer-step">02</span>
-					<h3>Templates</h3>
-					<p>Discover &amp; share templates based on a common standard.</p>
-					<img class="layer-photo" src="{{ '/assets/img/photos/chepe-nicoli-if0K7iBBDxw.jpg' | relative_url }}" alt="" width="960" height="640" loading="lazy" />
-				</li>
-				<li class="layer has-photo">
-					<span class="layer-step">03</span>
-					<h3>Tech</h3>
-					<p>Real learning comes from doing. With hands-on projects, guided mentorship, and AI-powered assistance, selfdriven transforms knowledge into action, helping you develop skills that truly matter.</p>
-					<img class="layer-photo" src="{{ '/assets/img/photos/unsplash-1687360441027.jpg' | relative_url }}" alt="" width="960" height="567" loading="lazy" />
-				</li>
-				<li class="layer has-photo">
-					<span class="layer-step">04</span>
-					<h3>Services</h3>
-					<p>The selfdriven services team can help your community with a range of professional and technology services.</p>
-					<p>Community, Education, Technology, Marketing, Finance &amp; Operations.</p>
-					<img class="layer-photo" src="{{ '/assets/img/photos/alex-radelich-rtCfGTI7nCA.jpg' | relative_url }}" alt="" width="960" height="640" loading="lazy" />
-				</li>
-			</ol>
-		</section>
-
-		<section class="scope hub" id="faqs" aria-labelledby="faqs-title">
-			<div class="section-heading">
-				<div><p class="eyebrow">FAQs</p><h2 id="faqs-title">Questions &amp; <em>Answers</em><span>.</span></h2></div>
-			</div>
-			<div class="scope-group">
-				<div class="scope-head">
-					<h3>Still have questions?</h3>
-					<p>We’re here to help!</p>
-					<a class="text-link" href="{{ '/contact' | relative_url }}">Get in Touch {% include arrow.html %}</a>
+	<section data-jarallax="" data-speed=".8" class="pt-0 mb-8 overlay bg-cover jarallax">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-12 text-center">
+					<p class="mt-0 lead mb-1 text-secondary fw-bolderx" style="color: var(--fyi-accent) !important;">
+						<a href="{{ '/octo' | relative_url }}" class="text-secondary" style="color: var(--fyi-accent) !important;">An initiative of selfdrivenOcto</a>
+					</p>
+					<p class="mt-0 lead mb-1 mt-2 text-secondary fw-bolderx" style="color: var(--fyi-accent) !important;">
+						 <a href="{{ '/whitepaper' | relative_url }}" class="text-secondary" style="color: var(--fyi-accent) !important;">Inspired by the selfdriven Whitepaper</a>
+					</p>
+					<p class="mt-0 lead mb-1 mt-2 text-secondary fw-bolderx" style="color: var(--fyi-accent) !important;">
+						<a href="{{ '/supporter' | relative_url }}" class="text-secondary fw-bolderx" style="color: var(--fyi-accent) !important;">Support
+							the selfdriven Foundation</a>
+					</p>
 				</div>
-				<div class="faq">
-					<details>
-						<summary>Who is selfdriven Foundation for? <svg class="plus-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary>
-						<p>selfdriven is for people and communities who crave more out of life. We’re here for independent minds. If you’re building, exploring, or rethinking how society can function, you’ll fit right in.</p>
-					</details>
-					<details>
-						<summary>How do I support the Foundation? <svg class="plus-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary>
-						<p>Visit our <a href="{{ '/supporter' | relative_url }}">supporters</a> page!</p>
-					</details>
-					<details>
-						<summary>How do I get started? <svg class="plus-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary>
-						<p>We have a number of resources to help communities get started. Let’s talk and we can work out the best solution for you.</p>
-					</details>
+				<div class="col-12 mt-6 text-center text-muted-80 small">
+					<a class="btn btn-rounded-circle p-2 lift" style="font-size: 1.8rem;" href="https://discord.gg/hGREt58wqW" target="_blank" rel="noopener" aria-label="Discord">
+						<img alt="" src="{{ '/assets/fyi/img/discord-white-solid.png' | relative_url }}"></a> <a class="btn btn-rounded-circle p-2 lift" style="font-size: 1.3rem; margin-left:8px;" href="https://x.com/selfdrivenOcto" target="_blank" rel="noopener" aria-label="X"><img alt="" class="ml-2" src="{{ '/assets/fyi/img/x-logo-white.png' | relative_url }}"></a> <a class="btn btn-rounded-circle p-2 lift" style="font-size: 1.8rem; margin-left:8px;" href="mailto:team@selfdriven.foundation" aria-label="Email"><svg class="fe-icon fe-mail ml-2 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a> <a class="btn btn-rounded-circle p-2 lift" style="font-size: 1.6rem; margin-left:8px;" href="https://github.com/selfdriven-foundation" target="_blank" rel="noopener" aria-label="GitHub"><svg class="fe-icon fe-github ml-2 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a> <a class="btn btn-rounded-circle p-2 lift" style="font-size: 1.6rem; margin-left:8px;" href="https://docs.selfdriven.foundation" target="_blank" rel="noopener" aria-label="docs.selfdriven.foundation"><svg class="fe-icon fe-book-open ml-2 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></a>
 				</div>
-			</div>
-		</section>
-
-		<section class="custom-banner cta-only" id="connect">
-			<div><p class="eyebrow">selfdriven &middot; Community</p><h2>Unlock Your Community’s Potential.</h2></div>
-			<div class="banner-copy"><a class="button light" href="https://www.selfdriven.community" target="_blank" rel="noopener">Self-Actuate Your Community <span>{% include arrow.html %}</span></a></div>
-		</section>
+			</div> <!-- / .row -->
+		</div> <!-- / .container -->
+	</section>
+	<section class="fyi-all" id="all-pages" aria-labelledby="all-pages-title">
+		<div class="section-heading">
+			<div><p class="eyebrow">selfdriven Foundation &middot; FYI</p><h2 id="all-pages-title">All FYI pages<span>.</span></h2></div>
+			<p class="section-note">Everything that was on selfdriven.fyi, A to Z.</p>
+		</div>
+		<ul class="scope-list link-list">
+				<li><a class="link-row" href="{{ '/accessibility' | relative_url }}"><span><strong>Accessibility</strong><small>selfdriven.foundation/accessibility</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/apps' | relative_url }}"><span><strong>Apps</strong><small>selfdriven.foundation/apps</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/arts' | relative_url }}"><span><strong>Arts</strong><small>selfdriven.foundation/arts</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/building-a-template' | relative_url }}"><span><strong>Building a Template</strong><small>selfdriven.foundation/building-a-template</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/cog-assist' | relative_url }}"><span><strong>Cog Assist</strong><small>selfdriven.foundation/cog-assist</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/collaboration' | relative_url }}"><span><strong>Collaboration</strong><small>selfdriven.foundation/collaboration</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/community' | relative_url }}"><span><strong>Community</strong><small>selfdriven.foundation/community</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/connect' | relative_url }}"><span><strong>Connect</strong><small>selfdriven.foundation/connect</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/effort' | relative_url }}"><span><strong>Effort</strong><small>selfdriven.foundation/effort</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/energy' | relative_url }}"><span><strong>Energy</strong><small>selfdriven.foundation/energy</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/engagement' | relative_url }}"><span><strong>Engagement</strong><small>selfdriven.foundation/engagement</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/experience' | relative_url }}"><span><strong>Experience</strong><small>selfdriven.foundation/experience</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/findingocto' | relative_url }}"><span><strong>FindingOcto</strong><small>selfdriven.foundation/findingocto</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/governance' | relative_url }}"><span><strong>Governance</strong><small>selfdriven.foundation/governance</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/growth' | relative_url }}"><span><strong>Growth</strong><small>selfdriven.foundation/growth</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/growth-cycle' | relative_url }}"><span><strong>Growth Cycle</strong><small>selfdriven.foundation/growth-cycle</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/identity' | relative_url }}"><span><strong>Identity</strong><small>selfdriven.foundation/identity</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/improvement-cycle' | relative_url }}"><span><strong>Improvement Cycle</strong><small>selfdriven.foundation/improvement-cycle</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/indicators' | relative_url }}"><span><strong>Indicators</strong><small>selfdriven.foundation/indicators</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/information-security' | relative_url }}"><span><strong>Information Security</strong><small>selfdriven.foundation/information-security</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/intelligence' | relative_url }}"><span><strong>Intelligence</strong><small>selfdriven.foundation/intelligence</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/intro-cardano' | relative_url }}"><span><strong>Intro Cardano</strong><small>selfdriven.foundation/intro-cardano</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/launch' | relative_url }}"><span><strong>Launch</strong><small>selfdriven.foundation/launch</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/learning' | relative_url }}"><span><strong>Learning</strong><small>selfdriven.foundation/learning</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/levelup' | relative_url }}"><span><strong>Level Up</strong><small>selfdriven.foundation/levelup</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/lms' | relative_url }}"><span><strong>LMS</strong><small>selfdriven.foundation/lms</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/next-steps' | relative_url }}"><span><strong>Next Steps</strong><small>selfdriven.foundation/next-steps</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/octets' | relative_url }}"><span><strong>Octets</strong><small>selfdriven.foundation/octets</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/octo' | relative_url }}"><span><strong>Octo</strong><small>selfdriven.foundation/octo</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/octomics' | relative_url }}"><span><strong>Octomics</strong><small>selfdriven.foundation/octomics</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/on-chain' | relative_url }}"><span><strong>On-chain</strong><small>selfdriven.foundation/on-chain</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/on-boarding' | relative_url }}"><span><strong>Onboarding</strong><small>selfdriven.foundation/on-boarding</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/organisation' | relative_url }}"><span><strong>Organisation</strong><small>selfdriven.foundation/organisation</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/os' | relative_url }}"><span><strong>OS</strong><small>selfdriven.foundation/os</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/play' | relative_url }}"><span><strong>Play</strong><small>selfdriven.foundation/play</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/protocol-for-change' | relative_url }}"><span><strong>Protocol for Change</strong><small>selfdriven.foundation/protocol-for-change</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/research' | relative_url }}"><span><strong>Research</strong><small>selfdriven.foundation/research</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/roadmap' | relative_url }}"><span><strong>Roadmap</strong><small>selfdriven.foundation/roadmap</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/services' | relative_url }}"><span><strong>Services</strong><small>selfdriven.foundation/services</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/skills' | relative_url }}"><span><strong>Skills</strong><small>selfdriven.foundation/skills</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/society' | relative_url }}"><span><strong>Society</strong><small>selfdriven.foundation/society</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/spaces' | relative_url }}"><span><strong>Spaces</strong><small>selfdriven.foundation/spaces</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/supporter' | relative_url }}"><span><strong>Supporter</strong><small>selfdriven.foundation/supporter</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/team-members' | relative_url }}"><span><strong>Team members</strong><small>selfdriven.foundation/team-members</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/tech' | relative_url }}"><span><strong>Tech</strong><small>selfdriven.foundation/tech</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/templates' | relative_url }}"><span><strong>Templates</strong><small>selfdriven.foundation/templates</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/the-shift' | relative_url }}"><span><strong>The Shift</strong><small>selfdriven.foundation/the-shift</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/tokenomics' | relative_url }}"><span><strong>Tokenomics</strong><small>selfdriven.foundation/tokenomics</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/tokens' | relative_url }}"><span><strong>Tokens</strong><small>selfdriven.foundation/tokens</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/trust' | relative_url }}"><span><strong>Trust</strong><small>selfdriven.foundation/trust</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/wellbeing' | relative_url }}"><span><strong>Wellbeing</strong><small>selfdriven.foundation/wellbeing</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+				<li><a class="link-row" href="{{ '/whitepaper' | relative_url }}"><span><strong>Whitepaper</strong><small>selfdriven.foundation/whitepaper</small></span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
+		</ul>
+	</section>
